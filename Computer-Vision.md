@@ -1,1 +1,1 @@
-# Computer Vision
+This is where all the tutorials related to Computer Vision and working with Image data will be stored.
