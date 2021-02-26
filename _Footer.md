@@ -1,3 +1,3 @@
 
 ***
-<img src="https://github.com/gridsusc/GRIDS-Tutorials/blob/main/assets/img/GRIDS%20USC.JPG" alt="GRIDS Logo" width="200"/>
+<img src="https://github.com/gridsusc/GRIDS-Tutorials/blob/main/assets/img/GRIDS%20TUTORIALS.png" alt="GRIDS Tutorials Logo" width="200"/>
