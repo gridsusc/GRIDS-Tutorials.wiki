@@ -1,0 +1,3 @@
+Welcome to the GRIDS-Tutorials wiki!
+GRIDS Tutorials is a collaborative effort to create a collection of tutorials for all things Data Science and Computer Science. Our goal is to create a wiki of tutorials by USC Students, for USC Students to aid students of all levels across various topics.
+This wiki is associated with GRIDS (Graduates Rising in Informatics and Data Science) at the University of Southern California.
